@@ -1,41 +1,114 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Landing page</title>
-        <link rel="stylesheet" href="style.css">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    </head>
-    <body>
-        <canvas id="canvas"></canvas>
-        <header>
-            <a href="index.html">
-                <img src="media/banner.png" alt="banner" class="banner">
-            </a>
-            <h1 id="about-title"><span>Software developer and 3D artist</span></h1>
-        </header>
-        <a href="portfolio.html"><h2 id="typewriterLink"></h2></a>
-            <div class="paragraph">
-            <p>
-                I'm currently studying computer science at the university of Catania(UNICT).
-                <br>
-                My current skillset is:
-                <ul>
-                    <li>3D modelling(Blender)</li>
-                    <li>kicad(pcb available on my github)</li>
-                    <li>C/C++ embedded systems programming</li>
-                    <li>OOP programming(C++/Java)</li>
-                    <li>php/javascript (server-side, client-side)</li>
-                    <li>familiarity with linux based computer systems</li>
-                </ul>
-            </p>
-            </div>
-            <nav id="contactBar">
-                <a href="https://github.com/Marc0-dev"><img id="contactImage" src="media/github-icon.png" alt="github"></a>
-                <a href="https://www.instagram.com/arg0n6ut6?igsh=YzVlMWFleWZzdGh3"><img id="contactImage" src="media/instagram-icon.png" alt="instagram"></a>
-                <a href="https://www.tiktok.com/@arg0n6ut?_t=ZN-90XpGZgogkQ&_r=1"><img id="contactImage" src="media/tiktok-round-icon.png" alt="tiktok"></a>
-                <a href="https://www.linkedin.com/in/marco-cunsolo-7310b52a5/"><img id="contactImage" src="media/linkedin-icon.png" alt="linkedin"></a>
-                <a href="mailto:marcocunsolo8@gmail.com"><img id="contactImage" src="media/mail-227.png" alt="mailto:marcocunsolo8@gmail.com"></a>
-            </nav>
-    </body>
-    <script src="main.js"></script>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marc0-dev // Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Share+Tech+Mono&family=Silkscreen&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="void-wrapper">
+    <!-- Header & Emblema Centrale -->
+    <header class="dark-header">
+      <div class="title-block">
+        <span class="sub-code">DEVELOPER // 3D.ARTIST</span>
+        <h1>MARC0-DEV</h1>
+      </div>
+    </header>
+
+    <!-- Viewport Panoramico Centrale -->
+    <section class="panoramic-stage">
+      <img src="banner" class="stage-bg" onerror="this.style.display='none'">
+      <div class="stage-overlay"></div>
+
+      <div class="hud-corner top-left">
+        <span class="bracket-title">⌜ ID ⌝</span>
+        <h2>SOFTWARE DEVELOPER<br>&amp; 3D ARTIST</h2>
+        <p>and Online Tutor</p>
+      </div>
+
+      <div class="hud-corner bottom-right">
+        <span class="bracket-title">⌜ STATUS.REPORT ⌝</span>
+        <p class="pixel-small">EMBEDDED // KICAD // BLENDER // LINUX<br>ALL SYSTEMS OPERATIONAL</p>
+        <a href="#projects" class="enter-link">↘ VIEW_PROJECTS</a>
+      </div>
+    </section>
+    <section class="data-columns">
+
+      <!-- Colonna 1: Quick Links / Social -->
+      <div class="col-box">
+        <span class="bracket-title">⌜ QUICK.LINKS ⌝</span>
+        <ul class="link-list">
+          <li><a href="https://github.com/Marc0-dev" target="_blank" rel="noopener">[ github ]</a></li>
+          <li><a href="https://www.instagram.com/arg0n6ut6?igsh=YzVlMWFleWZzdGh3" target="_blank" rel="noopener">[ instagram ]</a></li>
+          <li><a href="https://www.tiktok.com/@arg0n6ut?_t=ZN-90XpGZgogkQ&_r=1" target="_blank" rel="noopener">[ tiktok ]</a></li>
+          <li><a href="https://www.linkedin.com/in/marco-cunsolo-7310b52a5/" target="_blank" rel="noopener">[ linkedin ]</a></li>
+          <li><a href="mailto:marcocunsolo8@gmail.com">[ email.uplink ]</a></li>
+          <li><a href="https://preply.in/MARCO7IT42762412102?ts=17958738">[ Preply ]</a></li>
+        </ul>
+      </div>
+
+      <!-- Colonna 2: Skillset -->
+      <div class="col-box">
+        <span class="bracket-title">⌜ SKILLSET.V1 ⌝</span>
+        <ul class="tech-list">
+          <li>3D modelling (Blender)</li>
+          <li>KiCad (PCB available on GitHub)</li>
+          <li>C/C++ embedded systems</li>
+          <li>OOP programming (C++/Java)</li>
+          <li>PHP/JavaScript (server/client)</li>
+          <li>Linux based computer systems</li>
+        </ul>
+      </div>
+
+      <!-- Colonna 3: Info / Bio -->
+      <div class="col-box">
+        <span class="bracket-title">⌜ NODE.INFO ⌝</span>
+        <p class="mono-note">MARCO CUNSOLO<br>COMPUTER SCIENCE @ UNICT<br>HARDWARE + 3D + CODE</p>
+      </div>
+
+    </section>
+
+    <section id="projects" class="dark-projects">
+      <div class="section-bar">
+        <span class="bracket-title">⌜ SELECTED.PROJECTS ⌝</span>
+      </div>
+
+      <div class="dark-grid">
+        <article class="dark-card">
+          <div class="dark-card-head">
+            <span>PRJ.01 // KICAD &amp; C++</span>
+            <span>[ HARDWARE ]</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="PCB Project">
+          <div class="dark-card-body">
+            <h3>CUSTOM PCB &amp; EMBEDDED</h3>
+            <p>Schematic design, PCB layout in KiCad, and low-level C/C++ firmware available on GitHub.</p>
+            <a href="https://github.com/Marc0-dev/SJ413-clock" target="_blank" rel="noopener">[ LAUNCH REPOSITORY ]</a>
+          </div>
+        </article>
+
+        <article class="dark-card">
+          <div class="dark-card-head">
+            <span>PRJ.02 // ALLY</span>
+            <span>[ EMBEDDED SYSTEM DESIGN ]</span>
+          </div>
+          <img src="https://avatars.githubusercontent.com/u/125034620?s=200&v=4" alt="3D Render">
+          <div class="dark-card-body">
+            <h3>ESP32 Object Tracking</h3>
+            <p>TinyML based BLE tracking system</p>
+            <a href="https://github.com/UniCT-Internet-of-Things/Ally" target="_blank" rel="noopener">[ LAUNCH REPOSITORY ]</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <footer class="dark-footer">
+      <span>MARC0-DEV</span>
+    </footer>
+  </div>
+</body>
 </html>
